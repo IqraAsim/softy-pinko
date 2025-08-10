@@ -1,0 +1,241 @@
+.container {
+    position: relative;
+
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(50, 34, 34, 0.861);
+    /* black shade 40% transparent */
+}
+
+.navigation {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.content {
+    position: absolute;
+    color: black;
+    top: 300px;
+    left: 50%;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    transform: translate(-40%, -50%);
+}
+
+.subcontent {
+    position: absolute;
+    color: black;
+    top: 400px;
+    left: 50%;
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transform: translate(-40%, -50%);
+}
+
+.button-container {
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    background-color: lightskyblue;
+    padding: 20px;
+    border-radius: 30px;
+    transform: translate(-50%, -50%);
+}
+
+.button-container a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.button-container:hover {
+    background-color: lightblue;
+    border-radius: 30px;
+}
+
+ul {
+    background-color: lightgray;
+    overflow: hidden;
+    border-radius: 30px;
+
+}
+
+li {
+    list-style-type: none;
+    margin-top: 25px;
+    margin: 20px;
+    float: left;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+
+}
+
+li a:hover {
+    color: white;
+    background-color: lightblue;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.card-container {
+    position: absolute;
+    bottom: 20px;
+    /* thoda upar from bottom */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    width: 90%;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.card img {
+    width: 10%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ------section 2--------------------- */
+
+.section2-container {
+    position: relative;
+    margin: 80px;
+    padding: 20px;
+}
+
+.heading {
+    color: white;
+}
+
+.section2-container {
+    display: flex;
+    align-items: center;
+    /* vertical center */
+    justify-content: space-between;
+    padding: 20px;
+    gap: 20px;
+}
+
+.right-side {
+    flex: 1;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: slategrey;
+}
+
+.left-side {
+    flex: 1;
+}
+
+.left-side img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.sect3-container {
+    position: relative;
+    margin: 100px;
+    padding: 20px;
+}
+
+.sec3-left-side {
+    color: black;
+    padding: 20px;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+    background-color: slategrey;
+
+}
+
+.sec3-right-side {
+    position: absolute;
+    top: 0;
+    left: 65%;
+    width: 50%;
+    height: 100%;
+}
+
+/* ----------footer---------------- */
+
+footer {
+    background: linear-gradient(135deg, darkgrey, grey, lightgrey);
+    color: white;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer-left h3 {
+    color: #c77dff;
+    /* neon purple */
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+}
+
+.footer-left p {
+    font-size: 0.9rem;
+    color: #f0f0f0;
+}
+
+.footer-right ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.footer-right ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.95rem;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.footer-right ul li a:hover {
+    color: #c77dff;
+    /* neon purple */
+    text-shadow: 0 0 5px #c77dff, 0 0 10px #c77dff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
